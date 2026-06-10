@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+>
+<link rel="stylesheet" href="/css/cadastro.css">
+<link rel="stylesheet" href="styles.css">
+    <title>Cadastro</title>
+</head>
+<body>
+
+    <main class="container">
+
+<article>
+
+<h2>Criar Conta</h2>
+
+<form action="feed.html">
+
+<label>
+Nome
+<input type="text" required>
+</label>
+
+<label>
+E-mail
+<input type="email" required>
+</label>
+
+<label>
+Usuário
+<input type="text" required>
+</label>
+
+<label>
+Senha
+<input type="password" minlength="6" required>
+</label>
+
+<label>
+Confirmar Senha
+<input type="password" minlength="6" required>
+</label>
+
+<label>
+Gênero
+<select required>
+<option value="">Selecione</option>
+<option>Masculino</option>
+<option>Feminino</option>
+<option>Outro</option>
+</select>
+</label>
+
+<label>
+Data de Nascimento
+<input type="date" required>
+</label>
+
+<a href="/Feed/Feed.html" role="button" type="submit" >
+Cadastrar
+</a>
+
+</form>
+
+<a href="/Login/index.html" role="button" class="secondary">
+Já possuo uma conta
+</a>
+
+</article>
+
+</main>
+    
+</body>
+</html>

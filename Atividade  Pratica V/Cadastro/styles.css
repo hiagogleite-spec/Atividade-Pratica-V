@@ -1,0 +1,21 @@
+body{
+    background:#eef6ff;
+}
+
+body{
+    background-image: url("/img/photo-1772202289452-e9e87552527a.avif");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+article{
+    max-width:700px;
+    margin:40px auto;
+}
+
+h2{
+    text-align:center;
+    color:#2563eb;
+}

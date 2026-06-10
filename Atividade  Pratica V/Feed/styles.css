@@ -1,0 +1,36 @@
+body{
+    background:#434549;
+}
+
+body{
+    background-image: url("/img/photo-1771935289674-cec63aa9f53e\ 22.avif");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+.usuario{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:15px;
+}
+
+.avatar{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+}
+
+textarea{
+    min-height:120px;
+}
+
+article{
+    margin-bottom:20px;
+}
+
+strong{
+    color:#2563eb;
+}
